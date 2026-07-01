@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6f0085/v1
+canonical_location: https://kanripo.org/bkk/KR6f0085/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 稱讚淨土佛攝受經
+  identifiers:
+    alt_id:
+    - T12n0367
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T12/T12n0367.xml
+    old_id: T12n0367
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 明
+  label: 明
+  source_xml_id: wit2
+- short: 元
+  label: 元
+  source_xml_id: wit3
+- short: 敦
+  label: 敦
+  source_xml_id: wit4
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6f0085_000.yaml, hash: 'sha256:b0dd56b4c9a4c5042d77475de45302b9d3e6a876935e7b46a968c3b5360425a5'}
+  - {seq: 1, filename: KR6f0085_001.yaml, hash: 'sha256:6890a6c4c4790f630392f60df41462a08bc5f6b9a089d7fdb3cace352948b9f4'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6f0085_001.markers.yaml, hash: 'sha256:7936e134680aab0f697886115d6bacfe1598980afdc894713a4ed205e49cb712'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6f0085_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 4086
+  label: 稱讚淨土佛攝受經
+  type: juan
+  level: 1
+hash: sha256:0215852791568755121b92a19f9bffecda6b378acf820cb00f1730d5fdb10472
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6f0085/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 稱讚淨土佛攝受經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T12/T12n0367.xml
+    old_id: T12n0367
+hash: sha256:b0dd56b4c9a4c5042d77475de45302b9d3e6a876935e7b46a968c3b5360425a5
